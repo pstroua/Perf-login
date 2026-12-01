@@ -3,7 +3,7 @@
 import "./libs/shim/core.js";
 import "./libs/shim/expect.js";
 import "./libs/shim/urijs.js";
-import { faker } from '@faker-js/faker';
+import faker  from 'k6/x/faker';
 
 export let options = { maxRedirects: 4 };
 
@@ -13,7 +13,10 @@ postman[Symbol.for("initial")]({
   collection: {
     email_login: "",
     pass_login: "",
-    token: ""
+    token: "",
+    name:"",
+    email:"",
+    password:""
   },
   environment: {
     url2: "https://api.efi-academy.com/user-api/public/"
