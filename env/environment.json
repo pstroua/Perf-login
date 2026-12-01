@@ -1,0 +1,16 @@
+{
+	"id": "dd0ead80-5b2b-4879-ba54-03ee634befbb",
+	"name": "Pré Prod",
+	"values": [
+		{
+			"key": "url2",
+			"value": "https://api.efi-academy.com/user-api/public/",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-12-01T11:26:22.675Z",
+	"_postman_exported_using": "Postman/12.39.1"
+}
